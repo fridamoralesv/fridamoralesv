@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi!, I'm Frida Morales 
 
-<!--
-**fridamoralesv/fridamoralesv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Actuarial Science student at UDLAP, Mexico | Expected graduation: July 2027**
 
-Here are some ideas to get you started:
+I use statistics and programming to analyze economic and financial data,
+with a focus on forecasting, simulation and risk.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Skills
+- **Excel:** [data cleaning, pivot tables, financial functions]
+- **R:** [time series, regression, hypothesis testing]
+- **Python:** [simulation, data analysis]
+- **Languages:** Spanish (native), English (Advanced), Italian (Intermediate)
+
+
+
+
